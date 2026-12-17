@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orbit Secretary"
+  short_description: "Summarize tasks and compare next steps"
+  default_prompt: "Use $orbit-secretary to brief me on visible tasks and blockers. Do not send anything."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Voice Notify"
+  short_description: "Preview one local voice notification"
+  default_prompt: "Use $voice-notify to list local voices and preview a completion message as text."

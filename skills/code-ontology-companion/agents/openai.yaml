@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Ontology Companion"
+  short_description: "Trace code dependencies and change impact"
+  default_prompt: "Use $code-ontology-companion to trace a symbol and explain the limits of the evidence."
