@@ -10,7 +10,7 @@ GPT-6 Astra and GPT-6.1 Sol can consume the same bounded source evidence through
 
 ## AI: use local MCP with pinned evidence
 
-Use Windows, macOS or Linux with existing Python 3.9+. This standalone skill includes the analyzer, offline HTML and local MCP configuration instructions. Use the same-version complete package for the local stdio server; no hosted endpoint is required. Configure only the requested local entry, preserve unrelated entries and verify actual tool availability in a fresh host process. Installing files does not make MCP tools immediately callable.
+Use Windows, macOS or Linux with Python 3.9 or later. This standalone package provides the local analyzer and offline HTML. Use the CLI unless the host already provides a suitable authorized local tool. Never add or change host services from this skill.
 
 Check the registered workspace and source freshness first. The complete package has twelve read-only tools: the seven existing workspace/status/search/neighbors/history/changes/lineage tools plus `ontology_large_modules`, `ontology_large_search`, `ontology_large_neighbors`, `ontology_evidence_bundle` and `ontology_evidence_pack`. For an ordinary workspace, pin related reads to the same snapshot and use the bounded evidence bundle for a focused question. For a large project, list modules, pin one catalog, search exact selected module roots, then inspect paths within a selected module. Catalog queries do not resolve cross-module calls.
 

@@ -62,9 +62,7 @@ Open generated `graph.html` locally. Choose English, 한국어, 日本語, 简�
 
 RDF 1.1 Turtle, `RelationshipEvidence` and the bounded PROV-O lineage remain exports of the same ontology. Development/CI validation can use the pinned optional dependencies in `requirements-validation.txt` for an independent RDF parser, SHACL shapes and exact JSON/Turtle triple parity. These dependencies are not needed by the plugin runtime; a missing dependency reports unavailable validation, not a pass.
 
-```bash
-python3 scripts/validate_rdf_contract.py --json "/path/ontology.json" --turtle "/path/ontology.ttl" --lineage "/path/lineage.ttl"
-```
+The optional RDF validator is a separate upstream developer tool. See [the complete release](https://github.com/battle-doll/code-ontology-companion/releases/tag/v1.0.3).
 
 A structural RDF pass is not source-analysis accuracy, complete PROV conformance or runtime proof. Conservative Java dispatch and Python definition-time/dynamic behavior retain their documented partial boundaries. JS/TS analysis and cross-module resolution remain outside this release's supported graph analysis.
 
