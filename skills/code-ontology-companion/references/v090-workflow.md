@@ -68,4 +68,4 @@ python3 scripts/validate_rdf_contract.py --json "/path/ontology.json" --turtle "
 
 A structural RDF pass is not source-analysis accuracy, complete PROV conformance or runtime proof. Conservative Java dispatch and Python definition-time/dynamic behavior retain their documented partial boundaries. JS/TS analysis and cross-module resolution remain outside this release's supported graph analysis.
 
-[Local MCP setup](local-mcp.md) · [Privacy operations](privacy-operations.md)
+[Existing local MCP](local-mcp.md) · [Privacy operations](privacy-operations.md)

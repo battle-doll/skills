@@ -106,49 +106,9 @@ python3 "$COMPANION" init \
 
 Initialization creates an immutable snapshot containing JSON, RDF 1.1 Turtle, a report, a self-contained interactive HTML workbench, a private source manifest, and PROV-O-compatible lineage. The workbench searches the full portable index but renders only a bounded relationship neighborhood at a time. It also registers a random local workspace ID so the read-only MCP server can query it without accepting arbitrary filesystem paths.
 
-### Optional read-only local MCP
+### Existing read-only connection
 
-Configure the local MCP server only when the user asks to enable or use it.
-Read [local-mcp.md](local-mcp.md) first. The official Skills bundle
-provides this setup workflow, and the matching complete plugin package on the
-project's GitHub Releases page supplies `mcp/server.py` with its bundled
-scripts. Keep those files together and do not download, install, relocate, or
-synthesize the server without separate authorization.
-
-Before changing Codex configuration, verify Python 3.9 or newer and the exact
-complete-package server as regular files, show the resolved paths, preserve all
-unrelated configuration, and obtain confirmation. Do not add a duplicate
-manual entry when the bundled `.mcp.json` entry already loads successfully.
-
-On macOS, resolve `python3` with `command -v python3`; on Linux, do the same or
-use the distribution's verified absolute Python 3 path. Configure the resolved
-absolute paths in `~/.codex/config.toml`:
-
-```toml
-[mcp_servers."code-ontology-companion-local"]
-command = "/absolute/path/to/python3"
-args = ["/absolute/path/to/complete-code-ontology-companion/mcp/server.py"]
-startup_timeout_sec = 30
-enabled = true
-```
-
-On Windows, resolve an existing Python 3.9+ interpreter with
-`py -3 -c "import sys; print(sys.executable)"`, then use literal TOML strings in
-`%USERPROFILE%\.codex\config.toml`:
-
-```toml
-[mcp_servers."code-ontology-companion-local"]
-command = 'C:\absolute\path\to\python.exe'
-args = ['C:\absolute\path\to\complete-code-ontology-companion\mcp\server.py']
-startup_timeout_sec = 30
-enabled = true
-```
-
-Open a fresh Codex process after configuration. First call
-`ontology_list_workspaces`, then use the returned snake-case `workspace_id` with
-`ontology_status` or another read tool. Never pass an arbitrary filesystem path
-to MCP. Initialization, refresh, and lineage writes remain explicit CLI
-operations, and MCP never invokes optional local-LLM enrichment.
+Use [local-mcp.md](local-mcp.md) for reads through an already connected server. The bundled CLI is sufficient for a standalone installation. Keep registration, initialization and refresh separate from reading a snapshot.
 
 ### Visualization command counts
 

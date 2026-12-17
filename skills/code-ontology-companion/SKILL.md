@@ -3,7 +3,7 @@ name: code-ontology-companion
 description: Generate a local ontology pipeline from authorized code, query sealed typed policies, map source structure, or explore offline HTML. Includes Python AST and conservative Java, JS/TS, Bash and additional language adapters. Provides source evidence, not runtime traces. Does not manage general project memories or validate arbitrary contracts.
 metadata:
   author: battle-doll
-  version: "1.0.3"
+  version: "1.0.3-standalone.1"
 ---
 
 # Code Ontology Companion
@@ -36,7 +36,7 @@ Resolve the installed directory containing this SKILL.md. Verify `scripts/compan
 - Existing workspace: list registered workspaces through available local MCP, then check status. Use its workspace ID; MCP does not accept arbitrary paths. If MCP is unavailable, use the bundled CLI with the selected workspace. Do not reinstall or reconfigure a working setup.
 - New workspace: read [workspace-setup.md](references/workspace-setup.md). Run `doctor` and `preflight` first; summarize support and exclusions. Show a new workspace outside the target and disclose local symbol/path/line data, private absolute repository path and per-file SHA-256 manifest. Initialize after authorization, including authorization already explicit in the user's request.
 - Large project: read [large-project.md](references/large-project.md). Use explicit non-overlapping module roots, a read-only `large-preflight`, and sequential module snapshots with a pinned catalog. Use `large-sync` for changed modules. For AI retrieval, list `large-modules` first, select exact roots for `large-query`, then use `large-impact` within a selected module; pin related reads with `--catalog-snapshot`. This mode does not produce a combined whole-project call graph or raise individual module limits.
-- Local MCP configuration: read [local-mcp.md](references/local-mcp.md). The official skills-only bundle includes setup guidance; the complete GitHub package includes the local server. Do not invent a remote endpoint or silently add a duplicate server.
+- Existing local MCP: read [local-mcp.md](references/local-mcp.md) for read-only queries. This skill does not install servers, change host settings or start services. Use the bundled CLI when the host has no suitable tool.
 - Optional local inference: use only when the user requests it. Read [local-llm.md](references/local-llm.md) and the consent sequence in workspace-setup.md. No silent model selection, installation, download, service start, probe, or configuration. An ordinary structural query does not need a model.
 - Code/Context interchange: read [code-reference.md](references/code-reference.md). Export selected references locally; retain immutable original evidence behind the locator. Contracts validation does not establish truth or current authorization. Do not store Context records or upload artifacts without the corresponding user request.
 
